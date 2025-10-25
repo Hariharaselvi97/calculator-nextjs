@@ -2,17 +2,12 @@
     margin: 0;
     padding: 0;
 }
-.head{
-    color:rgb(194, 28, 28);
-    text-align: center;
-    font-size:25px ;
-}
+
 .container{
    display: flex;
    justify-content: center;
    align-items: center;
-   height: 100vh;
-  
+   height: 100vh; 
 }
  .cal{
   
@@ -36,7 +31,8 @@ input{
     color:white;
     font-size: 22px;
     
-} button{
+} 
+.butt{
     border-radius: 10px;
     border: none;
     margin: 5px;
@@ -48,6 +44,11 @@ input{
 .butt1{
     grid-column: span 2;
     cursor: pointer;
+    background-color:grey;
+    border-radius: 10px;
+    border: none;
+    font-size: 18px;
+    color: white;
 }
 input ::placeholder{
     color: white;
