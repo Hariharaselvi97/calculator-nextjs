@@ -21,6 +21,29 @@
     height: 70vh;  
 }
  
+.butt{
+    border-radius: 10px;
+    border: none;
+    margin: 5px;
+    font-size: 20px;
+    background-color:grey;
+    color: white;
+    cursor: pointer;
+    padding: 5px;
+}
+.butt1{
+    grid-column: span 4;
+    cursor: pointer;
+    background-color:grey;
+    border-radius: 10px;
+    border: none;
+    font-size: 28px;
+    color: white;
+    font-weight: 600;
+    height: 40px;
+}
+
+
 input{
     grid-column: span 4;
     height: 60px;
@@ -30,26 +53,8 @@ input{
     background-color:grey;
     color:white;
     font-size: 22px;
+    height: 70px;
     
-} 
-.butt{
-    border-radius: 10px;
-    border: none;
-    margin: 5px;
-    font-size: 18px;
-    background-color:grey;
-    color: white;
-    cursor: pointer;
 }
-.butt1{
-    grid-column: span 2;
-    cursor: pointer;
-    background-color:grey;
-    border-radius: 10px;
-    border: none;
-    font-size: 18px;
-    color: white;
-}
-input ::placeholder{
-    color: white;
-}
+
+
