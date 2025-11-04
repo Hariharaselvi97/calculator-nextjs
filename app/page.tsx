@@ -24,12 +24,6 @@ export default function Home() {
      }
   }
 
- 
-// const handleOperator =(op:string)=>{
-//     setOperand(display);
-//     setOperator(op);
-//     setIsOperatorClicked(true); 
-// }
 
 const handleOperator=(op:string)=>{
   if(operator && operand){
@@ -37,13 +31,13 @@ const handleOperator=(op:string)=>{
      const b=parseFloat(display);
      let result=0;
 
-      if(operator ==="+"){
+    if(operator ==="+"){
     result =a+b;
-  }else if(operator === "-"){
+    }else if(operator === "-"){
     result = a-b;
-  }else if(operator === "*"){
+    }else if(operator === "*"){
     result = a*b;
-  }else if(operator === "/"){
+    }else if(operator === "/"){
     result = a/b;
   }
   setDisplay(result.toString());
@@ -54,6 +48,7 @@ const handleOperator=(op:string)=>{
   setOperator(op);
   setIsOperatorClicked(true);
 }
+
 
 const calculate=()=>{
   const a=parseFloat(operand);
@@ -114,9 +109,7 @@ return (
        <button className="butt1" onClick={calculate} >=</button>
        </div>
        </div>
-
-
-      
+  
 
   )
 }
