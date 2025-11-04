@@ -23,11 +23,36 @@ export default function Home() {
       setDisplay(display+num)
      }
   }
-  
-const handleOperator =(op:string)=>{
+
+ 
+// const handleOperator =(op:string)=>{
+//     setOperand(display);
+//     setOperator(op);
+//     setIsOperatorClicked(true); 
+// }
+
+const handleOperator=(op:string)=>{
+  if(operator && operand){
+     const a=parseFloat(operand);
+     const b=parseFloat(display);
+     let result=0;
+
+      if(operator ==="+"){
+    result =a+b;
+  }else if(operator === "-"){
+    result = a-b;
+  }else if(operator === "*"){
+    result = a*b;
+  }else if(operator === "/"){
+    result = a/b;
+  }
+  setDisplay(result.toString());
+  setOperand(result.toString())
+  }else{
     setOperand(display);
-    setOperator(op);
-    setIsOperatorClicked(true);
+  }
+  setOperator(op);
+  setIsOperatorClicked(true);
 }
 
 const calculate=()=>{
@@ -47,8 +72,8 @@ const calculate=()=>{
  setDisplay(result.toString());
  setOperand("");
  setOperator("");
- setIsOperatorClicked(false);
-  
+ setIsOperatorClicked(true);
+   
 }
 
  
